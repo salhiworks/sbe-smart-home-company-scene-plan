@@ -1,0 +1,456 @@
+{
+  "about": "Provenance of every bundled photograph of smart-home-company-scene-plan: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/smart-home-company-scene-plan/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-29",
+  "originals": [
+    {
+      "master": "pexels-19473771.jpg",
+      "source": "pexels",
+      "pexelsId": 19473771,
+      "page": "https://www.pexels.com/photo/lamp-in-room-corner-19473771/",
+      "photographer": "saw sing",
+      "photographerProfile": "https://www.pexels.com/@saw-sing-809441970/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/19473771/pexels-photo-19473771.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5069,
+      "height": 6336,
+      "sha256": "656ad7f29b376291fbd2731a224ec1581b0ea73d48b6b703e62fcac623781e58",
+      "generated": false,
+      "uses": [
+        {
+          "id": "doorway",
+          "crop": {
+            "left": 420,
+            "top": 0,
+            "width": 4300,
+            "height": 6336
+          },
+          "retouch": [],
+          "alt": "A floor lamp lit in the corner of a sitting room, between a dark sofa, long curtains and a wing chair."
+        }
+      ]
+    },
+    {
+      "master": "pexels-39805580.jpg",
+      "source": "pexels",
+      "pexelsId": 39805580,
+      "page": "https://www.pexels.com/photo/cozy-living-room-with-armchairs-and-warm-lighting-39805580/",
+      "photographer": "Tasso Mitsarakis",
+      "photographerProfile": "https://www.pexels.com/@tasso-mitsarakis-4849571/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/39805580/pexels-photo-39805580.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4896,
+      "height": 3264,
+      "sha256": "4f3df44478a40e112cc584fa1916e0286ceb08942686526be87a31248cadc1b1",
+      "generated": false,
+      "uses": [
+        {
+          "id": "armchairs",
+          "crop": null,
+          "retouch": [],
+          "alt": "Two armchairs beside a lit floor lamp and long curtains, with daylight behind a sheer."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8142059.jpg",
+      "source": "pexels",
+      "pexelsId": 8142059,
+      "page": "https://www.pexels.com/photo/contemporary-kitchen-8142059/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8142059/pexels-photo-8142059.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3200,
+      "height": 4800,
+      "sha256": "47959cb981c443e9423060dfe9545df362cc2f81c2f8e02558e9fc4d906f442b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "pendants",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 3200,
+            "height": 4000
+          },
+          "retouch": [],
+          "alt": "Three pendant lights hanging over a dark kitchen counter with two wire stools."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4819052.jpg",
+      "source": "pexels",
+      "pexelsId": 4819052,
+      "page": "https://www.pexels.com/photo/old-radiator-near-windowsill-at-home-in-daylight-4819052/",
+      "photographer": "Erik Mclean",
+      "photographerProfile": "https://www.pexels.com/@introspectivedsgn/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4819052/pexels-photo-4819052.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "6dd5eca9aea953efebfbec2131301abb04e473aab1081decff713b883445f21c",
+      "generated": false,
+      "uses": [
+        {
+          "id": "radiator",
+          "crop": null,
+          "retouch": [],
+          "alt": "A cast-iron radiator under a window hung with sheer curtains."
+        }
+      ]
+    },
+    {
+      "master": "pexels-10343928.jpg",
+      "source": "pexels",
+      "pexelsId": 10343928,
+      "page": "https://www.pexels.com/photo/dark-hotel-room-with-curtains-drawn-10343928/",
+      "photographer": "Kseniya Budko",
+      "photographerProfile": "https://www.pexels.com/@kseniya-budko-58499146/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/10343928/pexels-photo-10343928.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4160,
+      "height": 6240,
+      "sha256": "692688a53cb26c053c5d5a508e29c12a449b1d734ece1f5fa0bb6b7bfb070209",
+      "generated": false,
+      "uses": [
+        {
+          "id": "curtains-drawn",
+          "crop": {
+            "left": 0,
+            "top": 900,
+            "width": 4160,
+            "height": 5200
+          },
+          "retouch": [],
+          "alt": "Long curtains drawn across a window in a dark bedroom, a wall light glowing beside them."
+        }
+      ]
+    },
+    {
+      "master": "pexels-31869539.jpg",
+      "source": "pexels",
+      "pexelsId": 31869539,
+      "page": "https://www.pexels.com/photo/vintage-turntable-with-vinyl-records-in-cozy-room-31869539/",
+      "photographer": "Alina Rossoshanska",
+      "photographerProfile": "https://www.pexels.com/@alina-rossoshanska-338724645/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/31869539/pexels-photo-31869539.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3648,
+      "height": 5472,
+      "sha256": "68477528f7b31996b8aa7ee7f8a3589911595e814406c4db8c3c02bb5754922b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "turntable",
+          "crop": {
+            "left": 0,
+            "top": 2240,
+            "width": 3648,
+            "height": 2880
+          },
+          "retouch": [
+            {
+              "left": 840,
+              "top": 3920,
+              "width": 380,
+              "height": 200,
+              "blur": 9,
+              "why": "the maker’s badge on the record player"
+            }
+          ],
+          "alt": "A record player in a pale wooden case on a sideboard, with prints leaning behind it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-2168382.jpg",
+      "source": "pexels",
+      "pexelsId": 2168382,
+      "page": "https://www.pexels.com/photo/powered-on-gold-desk-lamp-on-desk-with-opened-book-2168382/",
+      "photographer": "Yury Rymko",
+      "photographerProfile": "https://www.pexels.com/@yury-rymko-1136755/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/2168382/pexels-photo-2168382.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 3376,
+      "sha256": "db721fe9f5cb06adb285c007d0245ee43d4d72ee399e32ce3927256efc9d1bda",
+      "generated": false,
+      "uses": [
+        {
+          "id": "desk",
+          "crop": null,
+          "retouch": [],
+          "alt": "A brass desk lamp lit over an open book on a white desk with a round cable outlet."
+        }
+      ]
+    },
+    {
+      "master": "pexels-17536106.jpg",
+      "source": "pexels",
+      "pexelsId": 17536106,
+      "page": "https://www.pexels.com/photo/wall-button-smart-home-automation-17536106/",
+      "photographer": "Jakub Zerdzicki",
+      "photographerProfile": "https://www.pexels.com/@jakubzerdzicki/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/17536106/pexels-photo-17536106.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 2998,
+      "height": 2000,
+      "sha256": "b3d7208faa1ab4bfada6495f89d52613b21c1f3eeded250db096dd9328c85f46",
+      "generated": false,
+      "uses": [
+        {
+          "id": "wall-switch",
+          "crop": null,
+          "retouch": [],
+          "alt": "A white smart switch on a wall beside a bedroom door, a small bulb symbol next to it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6198663.jpg",
+      "source": "pexels",
+      "pexelsId": 6198663,
+      "page": "https://www.pexels.com/photo/modern-kitchen-with-stylish-furniture-and-lamp-6198663/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6198663/pexels-photo-6198663.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 7277,
+      "height": 4857,
+      "sha256": "1d36b4e356492130704f89eb77c6b50a92a96182537adf5b5646d66d66ed83ef",
+      "generated": false,
+      "uses": [
+        {
+          "id": "island",
+          "crop": null,
+          "retouch": [],
+          "alt": "A dark kitchen island with three stools under a long pendant light, downlights in the ceiling and sheer curtains at the windows."
+        }
+      ]
+    },
+    {
+      "master": "pexels-28703872.jpg",
+      "source": "pexels",
+      "pexelsId": 28703872,
+      "page": "https://www.pexels.com/photo/cozy-lamp-in-stylish-interior-room-corner-28703872/",
+      "photographer": "Orhan Pergel",
+      "photographerProfile": "https://www.pexels.com/@skylake/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/28703872/pexels-photo-28703872.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4472,
+      "height": 6708,
+      "sha256": "272d2a172cd0ed13d8f27a41ae2facb91f8e7ee28b772bdb67ffc75161b32431",
+      "generated": false,
+      "uses": [
+        {
+          "id": "corner-lamp",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 4472,
+            "height": 5590
+          },
+          "retouch": [],
+          "alt": "A floor lamp with a fabric shade lit against sheer curtains in the corner of a room."
+        }
+      ]
+    },
+    {
+      "master": "pexels-36363112.jpg",
+      "source": "pexels",
+      "pexelsId": 36363112,
+      "page": "https://www.pexels.com/photo/cozy-living-room-with-sofa-and-lamp-36363112/",
+      "photographer": "Josh Sorenson",
+      "photographerProfile": "https://www.pexels.com/@joshsorenson/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/36363112/pexels-photo-36363112.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4773,
+      "height": 3182,
+      "sha256": "7b0e2d3f61c03f98118208ecc2d464560d57fc4a3ca8008bc97ab8bbbe8951fe",
+      "generated": false,
+      "uses": [
+        {
+          "id": "sofa",
+          "crop": null,
+          "retouch": [],
+          "alt": "A low corduroy sofa against a wall washed with warm light from a two-headed floor lamp."
+        }
+      ]
+    },
+    {
+      "master": "pexels-11907611.jpg",
+      "source": "pexels",
+      "pexelsId": 11907611,
+      "page": "https://www.pexels.com/photo/lamp-near-bed-11907611/",
+      "photographer": "Диана Дунаева",
+      "photographerProfile": "https://www.pexels.com/@1434506/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/11907611/pexels-photo-11907611.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4160,
+      "height": 6240,
+      "sha256": "14a2e0a9659e23da2e15c9da8286f62265ff09fb61225ba7294c7215ebfdf36f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "reading-light",
+          "crop": {
+            "left": 0,
+            "top": 1040,
+            "width": 4160,
+            "height": 5200
+          },
+          "retouch": [],
+          "alt": "A bed with white pillows under a small reading light on the wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9468795.jpg",
+      "source": "pexels",
+      "pexelsId": 9468795,
+      "page": "https://www.pexels.com/photo/white-and-brown-window-curtain-9468795/",
+      "photographer": "Lisa Fotios",
+      "photographerProfile": "https://www.pexels.com/@fotios-photos/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9468795/pexels-photo-9468795.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3888,
+      "height": 5184,
+      "sha256": "8bb22d663403bebd40b3a310a29551f47e4a73230d1e4afc7d8fcb3a8ada019f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "sheers",
+          "crop": {
+            "left": 0,
+            "top": 324,
+            "width": 3888,
+            "height": 4860
+          },
+          "retouch": [],
+          "alt": "A bedroom with a made bed and sheer curtains across a wide window, a radiator beneath it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-36344878.jpg",
+      "source": "pexels",
+      "pexelsId": 36344878,
+      "page": "https://www.pexels.com/photo/white-radiator-against-textured-brick-wall-36344878/",
+      "photographer": "Jan van der Wolf",
+      "photographerProfile": "https://www.pexels.com/@jan-van-der-wolf-11680885/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/36344878/pexels-photo-36344878.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5920,
+      "height": 3946,
+      "sha256": "c0ac0376c03195bc507b86175f973fe016680e55eccf10e31e4a4f11b01cdceb",
+      "generated": false,
+      "uses": [
+        {
+          "id": "valve",
+          "crop": null,
+          "retouch": [],
+          "alt": "A white panel radiator and its valve on a painted brick wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8353689.jpg",
+      "source": "pexels",
+      "pexelsId": 8353689,
+      "page": "https://www.pexels.com/photo/sunlight-shining-through-the-window-curtains-8353689/",
+      "photographer": "Dmax Tran",
+      "photographerProfile": "https://www.pexels.com/@dmax-tran-1398585/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8353689/pexels-photo-8353689.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4178,
+      "height": 2775,
+      "sha256": "e9b43e0cb52781dbe7ca0d4c8f13d18c15032b47441b46e23ac9055c4c8360b6",
+      "generated": false,
+      "uses": [
+        {
+          "id": "curtain-light",
+          "crop": {
+            "left": 1080,
+            "top": 0,
+            "width": 2220,
+            "height": 2775
+          },
+          "retouch": [],
+          "alt": "Sunlight through patterned sheer curtains at a window."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8968179.jpg",
+      "source": "pexels",
+      "pexelsId": 8968179,
+      "page": "https://www.pexels.com/photo/wooden-framed-bed-with-lamp-on-headboard-8968179/",
+      "photographer": "Наталья Маркина",
+      "photographerProfile": "https://www.pexels.com/@79380313/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8968179/pexels-photo-8968179.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3632,
+      "height": 4843,
+      "sha256": "f59725ae05e3ab355dfebe28c910aaf3c1681e308bc1b5c9c04fd81cfe2d689c",
+      "generated": false,
+      "uses": [
+        {
+          "id": "headboard",
+          "crop": {
+            "left": 0,
+            "top": 600,
+            "width": 3632,
+            "height": 4243
+          },
+          "retouch": [],
+          "alt": "A wall light glowing beside a timber-framed headboard and white pillows."
+        }
+      ]
+    },
+    {
+      "master": "pexels-36930255.jpg",
+      "source": "pexels",
+      "pexelsId": 36930255,
+      "page": "https://www.pexels.com/photo/magnificent-king-s-college-chapel-at-sunset-in-cambridge-36930255/",
+      "photographer": "Deividas Vasinas",
+      "photographerProfile": "https://www.pexels.com/@deividas-vasinas-3228073/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/36930255/pexels-photo-36930255.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6226,
+      "height": 4151,
+      "sha256": "fcc775be7596b5e13ebb46f8eb765716f2c398c1c82d170fa17c62e2cec0f562",
+      "generated": false,
+      "uses": [
+        {
+          "id": "cambridge",
+          "crop": {
+            "left": 0,
+            "top": 180,
+            "width": 6226,
+            "height": 3240
+          },
+          "retouch": [],
+          "alt": "King’s College Chapel and the Gibbs Building across the lawns of the Backs, Cambridge, at sunset."
+        }
+      ]
+    }
+  ]
+}
